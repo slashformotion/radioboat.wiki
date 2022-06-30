@@ -8,12 +8,27 @@ alias rb="RADIOBOAT_EDITOR=nvim radioboat -u ~/.cache/radioboat/urls.csv" --volu
 ```
 This alias set the editor used by radioboat to neovim, change the default path to the url file and set the volume to 50%.
 
+## Flags
+
+***Global flags***
+| Flag   |      Comment      | default  |
+|:----------|:-------------:|:-------------:|
+| `urls-file` or `u` |  change the default path to the url file | `"~/.config/radioboat/urls.csv"` |
+
+***Root command***
+| Flag   |      Comment      | default  |
+|:----------|:-------------:|:-------------:|
+| `volume` | set the volume | `80` |
+| `player` | set the player Radioboat will use [^1] | `"mpv"` |
+
+[^1]: Please note that at the time of writing, only mpv is supported. If you want to add a player you need to add it to the [player](https://pkg.go.dev/github.com/slashformotion/radioboat@v0.1.0/internal/players) module. The player must implement the [RadioPlayer](https://pkg.go.dev/github.com/slashformotion/radioboat@v0.1.0/internal/players#RadioPlayer) interface
+
 # Env Variables
 
 > If you have no idea what are environment variables check [this](https://linuxize.com/post/how-to-set-and-list-environment-variables-in-linux/).
 
 | Name   |      Comment      | default  |
 |:----------|:-------------:|:-------------:|
-| `RADIOBOAT_EDITOR` |  This takes precedence over the common variable `EDITOR`. It set the editor Radioboat will use. | `vim` |
+| `RADIOBOAT_EDITOR` |  This takes precedence over the common variable `EDITOR`. It set the editor Radioboat will use. | `"vim"` |
 
 
