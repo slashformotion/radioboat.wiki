@@ -8,6 +8,6 @@ Ideally in `~/.config/radioboat/urls.csv` but you can use the global flag `-u` t
 
 Please head to [stations.csv](https://github.com/slashformotion/radioboat/blob/master/stations.csv)
 
-# Where can I find audio stream to listen to ? 
+# Where can I find audio streams to listen to ? 
 
 Please head to [radio-browser.info](https://www.radio-browser.info/).
