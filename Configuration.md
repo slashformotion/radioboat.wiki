@@ -8,6 +8,8 @@ alias rb="RADIOBOAT_EDITOR=nvim radioboat -u ~/.cache/radioboat/urls.csv" --volu
 ```
 This alias set the editor used by radioboat to neovim, change the default path to the url file and set the volume to 50%.
 
+Run `radioboat --help` to learn more about the available commands and flags or read the doc below.
+
 ## Flags
 
 ***Global flags***
