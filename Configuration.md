@@ -4,9 +4,9 @@ Right now there is no need for a config file, just set an alias (Learn how to cr
 
 For exemple here is my personal alias for bash: 
 ```
-alias rb="RADIOBOAT_EDITOR=nvim radioboat -u ~/.cache/radioboat/urls.csv" --volume 50
+alias rb="RADIOBOAT_EDITOR=nvim radioboat -u ~/.cache/radioboat/urls.csv" --volume 50 -t ~/cache/radioboat/saved_tracks.txt
 ```
-This alias set the editor used by radioboat to neovim, change the default path to the url file and set the volume to 50%.
+This alias set the editor used by radioboat to neovim, change the default path to the url file, change the default path to the track file  and set the volume to 50%.
 
 Run `radioboat --help` to learn more about the available commands and flags or read the doc below.
 
@@ -16,6 +16,7 @@ Run `radioboat --help` to learn more about the available commands and flags or r
 | Flag   |      Comment      | default  |
 |:----------|:-------------:|:-------------:|
 | `urls-file` or `u` |  change the default path to the url file | `"~/.config/radioboat/urls.csv"` |
+| `track-file` or `t` |  change the default path to the track-file | `"~/.tracks"` |
 
 ***Root command***
 | Flag   |      Comment      | default  |
